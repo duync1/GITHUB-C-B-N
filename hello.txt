@@ -1,1 +1,1 @@
-Xin chao tu Branch A
+Xin chao tu BranchA va BranchB
